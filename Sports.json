@@ -2,130 +2,399 @@
   "version": 1,
   "sports": [
     {
-      "id": "volleyball-en",
-      "name": {"en": "Volleyball", "es": "Voleibol"},
-      "locale": "en-US",
+      "id": "volleyball-es",
+      "name": {"es": "Voleibol", "en": "Volleyball", "ca": "Voleibol"},
+      "locale": "es-ES",
       "actions": [
-        {"en": "serve", "es": "saque"},
-        {"en": "reception", "es": "recepción"},
-        {"en": "block", "es": "bloqueo"},
-        {"en": "attack", "es": "ataque"},
-        {"en": "defense", "es": "defensa"},
-        {"en": "spike", "es": "remate"}
+        {"name": {"es": "saque", "en": "serve"}, "isScoring": false},
+        {"name": {"es": "recepcion", "en": "reception"}, "isScoring": false},
+        {"name": {"es": "bloqueo", "en": "block"}, "isScoring": true},
+        {"name": {"es": "ataque", "en": "attack"}, "isScoring": true},
+        {"name": {"es": "defensa", "en": "defense"}, "isScoring": false},
+        {"name": {"es": "remate", "en": "spike"}, "isScoring": true}
       ],
       "efectividad": [
-        {"name": {"en": "good", "es": "bien"}, "positive": true},
-        {"name": {"en": "ace", "es": "ace"}, "positive": true},
-        {"name": {"en": "point", "es": "punto"}, "positive": true},
-        {"name": {"en": "excellent", "es": "excelente"}, "positive": true},
-        {"name": {"en": "perfect", "es": "perfecto"}, "positive": true},
-        {"name": {"en": "fault", "es": "fallo"}, "positive": false},
-        {"name": {"en": "out", "es": "fuera"}, "positive": false},
-        {"name": {"en": "net", "es": "red"}, "positive": false}
+        {"name": {"es": "bien", "en": "good"}, "positive": true},
+        {"name": {"es": "efectiva", "en": "effective"}, "positive": true},
+        {"name": {"es": "gano", "en": "won"}, "positive": true},
+        {"name": {"es": "puntazo", "en": "great point"}, "positive": true},
+        {"name": {"es": "excelente", "en": "excellent"}, "positive": true},
+        {"name": {"es": "perfecto", "en": "perfect"}, "positive": true},
+        {"name": {"es": "punto", "en": "point"}, "positive": true},
+        {"name": {"es": "fallo", "en": "miss"}, "positive": false},
+        {"name": {"es": "mal", "en": "bad"}, "positive": false},
+        {"name": {"es": "fuera", "en": "out"}, "positive": false},
+        {"name": {"es": "red", "en": "net"}, "positive": false}
       ],
       "zones": [
-        {"code": "1", "name": {"en": "zone 1", "es": "zona 1"}},
-        {"code": "2", "name": {"en": "zone 2", "es": "zona 2"}},
-        {"code": "3", "name": {"en": "zone 3", "es": "zona 3"}},
-        {"code": "4", "name": {"en": "zone 4", "es": "zona 4"}},
-        {"code": "5", "name": {"en": "zone 5", "es": "zona 5"}},
-        {"code": "6", "name": {"en": "zone 6", "es": "zona 6"}}
+        {"code": "1", "name": {"es": "zona 1", "en": "zone 1"}},
+        {"code": "2", "name": {"es": "zona 2", "en": "zone 2"}},
+        {"code": "3", "name": {"es": "zona 3", "en": "zone 3"}},
+        {"code": "4", "name": {"es": "zona 4", "en": "zone 4"}},
+        {"code": "5", "name": {"es": "zona 5", "en": "zone 5"}},
+        {"code": "6", "name": {"es": "zona 6", "en": "zone 6"}}
+      ]
+    },
+    {
+      "id": "football-es",
+      "name": {"es": "Futbol", "en": "Football", "ca": "Futbol"},
+      "locale": "es-ES",
+      "actions": [
+        {"name": {"es": "disparo", "en": "shot"}, "isScoring": true},
+        {"name": {"es": "pase", "en": "pass"}, "isScoring": false},
+        {"name": {"es": "regate", "en": "dribble"}, "isScoring": false},
+        {"name": {"es": "entrada", "en": "tackle"}, "isScoring": false},
+        {"name": {"es": "falta", "en": "foul"}, "isScoring": false},
+        {"name": {"es": "corner", "en": "corner"}, "isScoring": false},
+        {"name": {"es": "penalti", "en": "penalty"}, "isScoring": true},
+        {"name": {"es": "parada", "en": "save"}, "isScoring": false},
+        {"name": {"es": "centro", "en": "cross"}, "isScoring": false},
+        {"name": {"es": "saque", "en": "kick-off"}, "isScoring": false}
+      ],
+      "efectividad": [
+        {"name": {"es": "gol", "en": "goal"}, "positive": true},
+        {"name": {"es": "bien", "en": "good"}, "positive": true},
+        {"name": {"es": "efectiva", "en": "effective"}, "positive": true},
+        {"name": {"es": "excelente", "en": "excellent"}, "positive": true},
+        {"name": {"es": "perfecto", "en": "perfect"}, "positive": true},
+        {"name": {"es": "fallo", "en": "miss"}, "positive": false},
+        {"name": {"es": "mal", "en": "bad"}, "positive": false},
+        {"name": {"es": "fuera", "en": "out"}, "positive": false},
+        {"name": {"es": "poste", "en": "post"}, "positive": false}
+      ],
+      "zones": [
+        {"code": "1", "name": {"es": "porteria", "en": "goal area"}},
+        {"code": "2", "name": {"es": "defensa izquierda", "en": "left defense"}},
+        {"code": "3", "name": {"es": "defensa central", "en": "center defense"}},
+        {"code": "4", "name": {"es": "defensa derecha", "en": "right defense"}},
+        {"code": "5", "name": {"es": "centro campo", "en": "midfield"}},
+        {"code": "6", "name": {"es": "ataque izquierda", "en": "left attack"}},
+        {"code": "7", "name": {"es": "ataque central", "en": "center attack"}},
+        {"code": "8", "name": {"es": "ataque derecha", "en": "right attack"}}
       ]
     },
     {
       "id": "handball-es",
-      "name": {"en": "Handball", "es": "Balonmano"},
+      "name": {"es": "Balonmano", "en": "Handball", "ca": "Handbol"},
       "locale": "es-ES",
       "actions": [
-        {"en": "shot", "es": "lanzamiento"},
-        {"en": "save", "es": "parada"},
-        {"en": "assist", "es": "asistencia"},
-        {"en": "steal", "es": "robo"},
-        {"en": "block", "es": "blocaje"},
-        {"en": "fast break", "es": "contraataque"},
-        {"en": "penalty", "es": "penalti"}
+        {"name": {"es": "lanzamiento", "en": "shot"}, "isScoring": true},
+        {"name": {"es": "pase", "en": "pass"}, "isScoring": false},
+        {"name": {"es": "bloqueo", "en": "block"}, "isScoring": false},
+        {"name": {"es": "robo", "en": "steal"}, "isScoring": false},
+        {"name": {"es": "falta", "en": "foul"}, "isScoring": false},
+        {"name": {"es": "penalti", "en": "penalty"}, "isScoring": true},
+        {"name": {"es": "parada", "en": "save"}, "isScoring": false}
       ],
       "efectividad": [
-        {"name": {"en": "goal", "es": "gol"}, "positive": true},
-        {"name": {"en": "saved", "es": "parada"}, "positive": true},
-        {"name": {"en": "good", "es": "bien"}, "positive": true},
-        {"name": {"en": "missed", "es": "fallado"}, "positive": false},
-        {"name": {"en": "post", "es": "poste"}, "positive": false},
-        {"name": {"en": "out", "es": "fuera"}, "positive": false}
+        {"name": {"es": "gol", "en": "goal"}, "positive": true},
+        {"name": {"es": "bien", "en": "good"}, "positive": true},
+        {"name": {"es": "efectiva", "en": "effective"}, "positive": true},
+        {"name": {"es": "excelente", "en": "excellent"}, "positive": true},
+        {"name": {"es": "fallo", "en": "miss"}, "positive": false},
+        {"name": {"es": "mal", "en": "bad"}, "positive": false},
+        {"name": {"es": "fuera", "en": "out"}, "positive": false},
+        {"name": {"es": "poste", "en": "post"}, "positive": false}
       ],
       "zones": [
-        {"code": "LW", "name": {"en": "left wing", "es": "extremo izquierdo"}},
-        {"code": "RW", "name": {"en": "right wing", "es": "extremo derecho"}},
-        {"code": "LB", "name": {"en": "left back", "es": "lateral izquierdo"}},
-        {"code": "CB", "name": {"en": "center back", "es": "central"}},
-        {"code": "RB", "name": {"en": "right back", "es": "lateral derecho"}},
-        {"code": "P", "name": {"en": "pivot", "es": "pivote"}},
-        {"code": "GK", "name": {"en": "goalkeeper", "es": "portero"}},
-        {"code": "7m", "name": {"en": "7 meters", "es": "7 metros"}}
+        {"code": "1", "name": {"es": "extremo izquierdo", "en": "left wing"}},
+        {"code": "2", "name": {"es": "lateral izquierdo", "en": "left back"}},
+        {"code": "3", "name": {"es": "central", "en": "center back"}},
+        {"code": "4", "name": {"es": "lateral derecho", "en": "right back"}},
+        {"code": "5", "name": {"es": "extremo derecho", "en": "right wing"}},
+        {"code": "6", "name": {"es": "pivote", "en": "pivot"}},
+        {"code": "7", "name": {"es": "porteria", "en": "goal"}}
       ]
     },
     {
-      "id": "basketball-en",
-      "name": {"en": "Basketball", "es": "Baloncesto"},
-      "locale": "en-US",
+      "id": "basketball-es",
+      "name": {"es": "Baloncesto", "en": "Basketball", "ca": "Basquetbol"},
+      "locale": "es-ES",
       "actions": [
-        {"en": "shot", "es": "tiro"},
-        {"en": "three pointer", "es": "triple"},
-        {"en": "free throw", "es": "tiro libre"},
-        {"en": "rebound", "es": "rebote"},
-        {"en": "assist", "es": "asistencia"},
-        {"en": "steal", "es": "robo"},
-        {"en": "block", "es": "tapón"},
-        {"en": "turnover", "es": "pérdida"},
-        {"en": "dunk", "es": "mate"}
+        {"name": {"es": "tiro", "en": "shot"}, "isScoring": true, "pointValue": 2},
+        {"name": {"es": "triple", "en": "three-pointer"}, "isScoring": true, "pointValue": 3},
+        {"name": {"es": "tiro libre", "en": "free throw"}, "isScoring": true, "pointValue": 1},
+        {"name": {"es": "rebote", "en": "rebound"}, "isScoring": false},
+        {"name": {"es": "asistencia", "en": "assist"}, "isScoring": false},
+        {"name": {"es": "robo", "en": "steal"}, "isScoring": false},
+        {"name": {"es": "tapon", "en": "block"}, "isScoring": false},
+        {"name": {"es": "perdida", "en": "turnover"}, "isScoring": false},
+        {"name": {"es": "falta", "en": "foul"}, "isScoring": false}
       ],
       "efectividad": [
-        {"name": {"en": "scored", "es": "anotado"}, "positive": true},
-        {"name": {"en": "good", "es": "bien"}, "positive": true},
-        {"name": {"en": "swish", "es": "limpio"}, "positive": true},
-        {"name": {"en": "missed", "es": "fallado"}, "positive": false},
-        {"name": {"en": "air ball", "es": "aire"}, "positive": false},
-        {"name": {"en": "rim", "es": "aro"}, "positive": false}
+        {"name": {"es": "canasta", "en": "basket"}, "positive": true},
+        {"name": {"es": "bien", "en": "good"}, "positive": true},
+        {"name": {"es": "excelente", "en": "excellent"}, "positive": true},
+        {"name": {"es": "punto", "en": "point"}, "positive": true},
+        {"name": {"es": "fallo", "en": "miss"}, "positive": false},
+        {"name": {"es": "mal", "en": "bad"}, "positive": false},
+        {"name": {"es": "fuera", "en": "out"}, "positive": false},
+        {"name": {"es": "hierro", "en": "iron"}, "positive": false}
       ],
       "zones": [
-        {"code": "P", "name": {"en": "paint", "es": "zona"}},
-        {"code": "ML", "name": {"en": "mid left", "es": "media izquierda"}},
-        {"code": "MR", "name": {"en": "mid right", "es": "media derecha"}},
-        {"code": "3L", "name": {"en": "three left", "es": "triple izquierda"}},
-        {"code": "3R", "name": {"en": "three right", "es": "triple derecha"}},
-        {"code": "3T", "name": {"en": "three top", "es": "triple frontal"}},
-        {"code": "FT", "name": {"en": "free throw line", "es": "línea de tiro libre"}}
+        {"code": "1", "name": {"es": "pintura", "en": "paint"}},
+        {"code": "2", "name": {"es": "media distancia", "en": "mid-range"}},
+        {"code": "3", "name": {"es": "triple izquierda", "en": "three-point left"}},
+        {"code": "4", "name": {"es": "triple centro", "en": "three-point center"}},
+        {"code": "5", "name": {"es": "triple derecha", "en": "three-point right"}}
       ]
     },
     {
       "id": "futsal-es",
-      "name": {"en": "Futsal", "es": "Fútbol Sala"},
+      "name": {"es": "Futbol Sala", "en": "Futsal", "ca": "Futbol Sala"},
       "locale": "es-ES",
       "actions": [
-        {"en": "shot", "es": "disparo"},
-        {"en": "pass", "es": "pase"},
-        {"en": "save", "es": "parada"},
-        {"en": "tackle", "es": "entrada"},
-        {"en": "corner", "es": "córner"},
-        {"en": "free kick", "es": "falta"},
-        {"en": "penalty", "es": "penalti"}
+        {"name": {"es": "disparo", "en": "shot"}, "isScoring": true},
+        {"name": {"es": "pase", "en": "pass"}, "isScoring": false},
+        {"name": {"es": "regate", "en": "dribble"}, "isScoring": false},
+        {"name": {"es": "entrada", "en": "tackle"}, "isScoring": false},
+        {"name": {"es": "falta", "en": "foul"}, "isScoring": false},
+        {"name": {"es": "corner", "en": "corner"}, "isScoring": false},
+        {"name": {"es": "penalti", "en": "penalty"}, "isScoring": true},
+        {"name": {"es": "parada", "en": "save"}, "isScoring": false}
       ],
       "efectividad": [
-        {"name": {"en": "goal", "es": "gol"}, "positive": true},
-        {"name": {"en": "on target", "es": "a puerta"}, "positive": true},
-        {"name": {"en": "saved", "es": "parada"}, "positive": true},
-        {"name": {"en": "missed", "es": "fallado"}, "positive": false},
-        {"name": {"en": "wide", "es": "fuera"}, "positive": false},
-        {"name": {"en": "post", "es": "poste"}, "positive": false}
+        {"name": {"es": "gol", "en": "goal"}, "positive": true},
+        {"name": {"es": "bien", "en": "good"}, "positive": true},
+        {"name": {"es": "excelente", "en": "excellent"}, "positive": true},
+        {"name": {"es": "fallo", "en": "miss"}, "positive": false},
+        {"name": {"es": "mal", "en": "bad"}, "positive": false},
+        {"name": {"es": "fuera", "en": "out"}, "positive": false},
+        {"name": {"es": "poste", "en": "post"}, "positive": false}
       ],
       "zones": [
-        {"code": "GK", "name": {"en": "goalkeeper area", "es": "área portero"}},
-        {"code": "DL", "name": {"en": "defense left", "es": "defensa izquierda"}},
-        {"code": "DR", "name": {"en": "defense right", "es": "defensa derecha"}},
-        {"code": "ML", "name": {"en": "midfield left", "es": "medio izquierda"}},
-        {"code": "MR", "name": {"en": "midfield right", "es": "medio derecha"}},
-        {"code": "AL", "name": {"en": "attack left", "es": "ataque izquierda"}},
-        {"code": "AR", "name": {"en": "attack right", "es": "ataque derecha"}}
+        {"code": "1", "name": {"es": "porteria", "en": "goal area"}},
+        {"code": "2", "name": {"es": "defensa izquierda", "en": "left defense"}},
+        {"code": "3", "name": {"es": "defensa derecha", "en": "right defense"}},
+        {"code": "4", "name": {"es": "centro", "en": "center"}},
+        {"code": "5", "name": {"es": "ataque izquierda", "en": "left attack"}},
+        {"code": "6", "name": {"es": "ataque derecha", "en": "right attack"}}
+      ]
+    },
+    {
+      "id": "padel-es",
+      "name": {"es": "Padel", "en": "Padel", "ca": "Pàdel"},
+      "locale": "es-ES",
+      "actions": [
+        {"name": {"es": "saque", "en": "serve"}, "isScoring": false},
+        {"name": {"es": "volea", "en": "volley"}, "isScoring": true},
+        {"name": {"es": "bandeja", "en": "tray shot"}, "isScoring": false},
+        {"name": {"es": "vibora", "en": "viper"}, "isScoring": true},
+        {"name": {"es": "remate", "en": "smash"}, "isScoring": true},
+        {"name": {"es": "globo", "en": "lob"}, "isScoring": false},
+        {"name": {"es": "dejada", "en": "drop shot"}, "isScoring": true},
+        {"name": {"es": "derecha", "en": "forehand"}, "isScoring": false},
+        {"name": {"es": "reves", "en": "backhand"}, "isScoring": false}
+      ],
+      "efectividad": [
+        {"name": {"es": "winner", "en": "winner"}, "positive": true},
+        {"name": {"es": "bien", "en": "good"}, "positive": true},
+        {"name": {"es": "punto", "en": "point"}, "positive": true},
+        {"name": {"es": "excelente", "en": "excellent"}, "positive": true},
+        {"name": {"es": "perfecto", "en": "perfect"}, "positive": true},
+        {"name": {"es": "fallo", "en": "miss"}, "positive": false},
+        {"name": {"es": "mal", "en": "bad"}, "positive": false},
+        {"name": {"es": "fuera", "en": "out"}, "positive": false},
+        {"name": {"es": "red", "en": "net"}, "positive": false}
+      ],
+      "zones": [
+        {"code": "1", "name": {"es": "fondo izquierda", "en": "back left"}},
+        {"code": "2", "name": {"es": "fondo derecha", "en": "back right"}},
+        {"code": "3", "name": {"es": "medio izquierda", "en": "mid left"}},
+        {"code": "4", "name": {"es": "medio derecha", "en": "mid right"}},
+        {"code": "5", "name": {"es": "red izquierda", "en": "net left"}},
+        {"code": "6", "name": {"es": "red derecha", "en": "net right"}}
+      ]
+    },
+    {
+      "id": "tennis-es",
+      "name": {"es": "Tenis", "en": "Tennis", "ca": "Tennis"},
+      "locale": "es-ES",
+      "actions": [
+        {"name": {"es": "saque", "en": "serve"}, "isScoring": true},
+        {"name": {"es": "derecha", "en": "forehand"}, "isScoring": false},
+        {"name": {"es": "reves", "en": "backhand"}, "isScoring": false},
+        {"name": {"es": "volea", "en": "volley"}, "isScoring": true},
+        {"name": {"es": "dejada", "en": "drop shot"}, "isScoring": true},
+        {"name": {"es": "smash", "en": "smash"}, "isScoring": true},
+        {"name": {"es": "resto", "en": "return"}, "isScoring": false}
+      ],
+      "efectividad": [
+        {"name": {"es": "ace", "en": "ace"}, "positive": true},
+        {"name": {"es": "winner", "en": "winner"}, "positive": true},
+        {"name": {"es": "bien", "en": "good"}, "positive": true},
+        {"name": {"es": "punto", "en": "point"}, "positive": true},
+        {"name": {"es": "excelente", "en": "excellent"}, "positive": true},
+        {"name": {"es": "fallo", "en": "miss"}, "positive": false},
+        {"name": {"es": "fuera", "en": "out"}, "positive": false},
+        {"name": {"es": "red", "en": "net"}, "positive": false},
+        {"name": {"es": "doble falta", "en": "double fault"}, "positive": false}
+      ],
+      "zones": [
+        {"code": "1", "name": {"es": "fondo izquierda", "en": "baseline left"}},
+        {"code": "2", "name": {"es": "fondo centro", "en": "baseline center"}},
+        {"code": "3", "name": {"es": "fondo derecha", "en": "baseline right"}},
+        {"code": "4", "name": {"es": "red izquierda", "en": "net left"}},
+        {"code": "5", "name": {"es": "red centro", "en": "net center"}},
+        {"code": "6", "name": {"es": "red derecha", "en": "net right"}}
+      ]
+    },
+    {
+      "id": "waterpolo-es",
+      "name": {"es": "Waterpolo", "en": "Water Polo", "ca": "Waterpolo"},
+      "locale": "es-ES",
+      "actions": [
+        {"name": {"es": "lanzamiento", "en": "shot"}, "isScoring": true},
+        {"name": {"es": "pase", "en": "pass"}, "isScoring": false},
+        {"name": {"es": "robo", "en": "steal"}, "isScoring": false},
+        {"name": {"es": "falta", "en": "foul"}, "isScoring": false},
+        {"name": {"es": "penalti", "en": "penalty"}, "isScoring": true},
+        {"name": {"es": "parada", "en": "save"}, "isScoring": false},
+        {"name": {"es": "expulsion", "en": "exclusion"}, "isScoring": false},
+        {"name": {"es": "contrataque", "en": "counter attack"}, "isScoring": false}
+      ],
+      "efectividad": [
+        {"name": {"es": "gol", "en": "goal"}, "positive": true},
+        {"name": {"es": "bien", "en": "good"}, "positive": true},
+        {"name": {"es": "excelente", "en": "excellent"}, "positive": true},
+        {"name": {"es": "fallo", "en": "miss"}, "positive": false},
+        {"name": {"es": "mal", "en": "bad"}, "positive": false},
+        {"name": {"es": "fuera", "en": "out"}, "positive": false},
+        {"name": {"es": "poste", "en": "post"}, "positive": false}
+      ],
+      "zones": [
+        {"code": "1", "name": {"es": "porteria", "en": "goal"}},
+        {"code": "2", "name": {"es": "boya izquierda", "en": "left post"}},
+        {"code": "3", "name": {"es": "boya central", "en": "center post"}},
+        {"code": "4", "name": {"es": "boya derecha", "en": "right post"}},
+        {"code": "5", "name": {"es": "lateral izquierdo", "en": "left flat"}},
+        {"code": "6", "name": {"es": "lateral derecho", "en": "right flat"}}
+      ]
+    },
+    {
+      "id": "rugby-es",
+      "name": {"es": "Rugby", "en": "Rugby", "ca": "Rugbi"},
+      "locale": "es-ES",
+      "actions": [
+        {"name": {"es": "ensayo", "en": "try"}, "isScoring": true, "pointValue": 5},
+        {"name": {"es": "transformacion", "en": "conversion"}, "isScoring": true, "pointValue": 2},
+        {"name": {"es": "penalti", "en": "penalty kick"}, "isScoring": true, "pointValue": 3},
+        {"name": {"es": "drop", "en": "drop goal"}, "isScoring": true, "pointValue": 3},
+        {"name": {"es": "pase", "en": "pass"}, "isScoring": false},
+        {"name": {"es": "patada", "en": "kick"}, "isScoring": false},
+        {"name": {"es": "placaje", "en": "tackle"}, "isScoring": false},
+        {"name": {"es": "touche", "en": "lineout"}, "isScoring": false},
+        {"name": {"es": "mele", "en": "scrum"}, "isScoring": false},
+        {"name": {"es": "falta", "en": "penalty"}, "isScoring": false}
+      ],
+      "efectividad": [
+        {"name": {"es": "bien", "en": "good"}, "positive": true},
+        {"name": {"es": "excelente", "en": "excellent"}, "positive": true},
+        {"name": {"es": "punto", "en": "point"}, "positive": true},
+        {"name": {"es": "efectiva", "en": "effective"}, "positive": true},
+        {"name": {"es": "fallo", "en": "miss"}, "positive": false},
+        {"name": {"es": "mal", "en": "bad"}, "positive": false},
+        {"name": {"es": "adelante", "en": "knock-on"}, "positive": false},
+        {"name": {"es": "fuera", "en": "out"}, "positive": false}
+      ],
+      "zones": [
+        {"code": "1", "name": {"es": "zona de marca", "en": "try zone"}},
+        {"code": "2", "name": {"es": "22 metros", "en": "22m line"}},
+        {"code": "3", "name": {"es": "centro campo", "en": "midfield"}},
+        {"code": "4", "name": {"es": "lateral izquierdo", "en": "left wing"}},
+        {"code": "5", "name": {"es": "lateral derecho", "en": "right wing"}}
+      ]
+    },
+    {
+      "id": "hockey-es",
+      "name": {"es": "Hockey", "en": "Hockey", "ca": "Hoquei"},
+      "locale": "es-ES",
+      "actions": [
+        {"name": {"es": "disparo", "en": "shot"}, "isScoring": true},
+        {"name": {"es": "pase", "en": "pass"}, "isScoring": false},
+        {"name": {"es": "entrada", "en": "tackle"}, "isScoring": false},
+        {"name": {"es": "corner", "en": "corner"}, "isScoring": false},
+        {"name": {"es": "penalti", "en": "penalty"}, "isScoring": true},
+        {"name": {"es": "parada", "en": "save"}, "isScoring": false},
+        {"name": {"es": "falta", "en": "foul"}, "isScoring": false},
+        {"name": {"es": "regate", "en": "dribble"}, "isScoring": false}
+      ],
+      "efectividad": [
+        {"name": {"es": "gol", "en": "goal"}, "positive": true},
+        {"name": {"es": "bien", "en": "good"}, "positive": true},
+        {"name": {"es": "excelente", "en": "excellent"}, "positive": true},
+        {"name": {"es": "fallo", "en": "miss"}, "positive": false},
+        {"name": {"es": "mal", "en": "bad"}, "positive": false},
+        {"name": {"es": "fuera", "en": "out"}, "positive": false},
+        {"name": {"es": "poste", "en": "post"}, "positive": false}
+      ],
+      "zones": [
+        {"code": "1", "name": {"es": "porteria", "en": "goal area"}},
+        {"code": "2", "name": {"es": "circulo", "en": "circle"}},
+        {"code": "3", "name": {"es": "defensa", "en": "defense"}},
+        {"code": "4", "name": {"es": "centro campo", "en": "midfield"}},
+        {"code": "5", "name": {"es": "ataque", "en": "attack"}}
+      ]
+    },
+    {
+      "id": "badminton-es",
+      "name": {"es": "Badminton", "en": "Badminton", "ca": "Bàdminton"},
+      "locale": "es-ES",
+      "actions": [
+        {"name": {"es": "saque", "en": "serve"}, "isScoring": false},
+        {"name": {"es": "clear", "en": "clear"}, "isScoring": false},
+        {"name": {"es": "drop", "en": "drop"}, "isScoring": true},
+        {"name": {"es": "smash", "en": "smash"}, "isScoring": true},
+        {"name": {"es": "drive", "en": "drive"}, "isScoring": false},
+        {"name": {"es": "net", "en": "net shot"}, "isScoring": true},
+        {"name": {"es": "reves", "en": "backhand"}, "isScoring": false}
+      ],
+      "efectividad": [
+        {"name": {"es": "punto", "en": "point"}, "positive": true},
+        {"name": {"es": "winner", "en": "winner"}, "positive": true},
+        {"name": {"es": "bien", "en": "good"}, "positive": true},
+        {"name": {"es": "excelente", "en": "excellent"}, "positive": true},
+        {"name": {"es": "fallo", "en": "miss"}, "positive": false},
+        {"name": {"es": "fuera", "en": "out"}, "positive": false},
+        {"name": {"es": "red", "en": "net"}, "positive": false},
+        {"name": {"es": "mal", "en": "bad"}, "positive": false}
+      ],
+      "zones": [
+        {"code": "1", "name": {"es": "fondo izquierda", "en": "back left"}},
+        {"code": "2", "name": {"es": "fondo derecha", "en": "back right"}},
+        {"code": "3", "name": {"es": "medio izquierda", "en": "mid left"}},
+        {"code": "4", "name": {"es": "medio derecha", "en": "mid right"}},
+        {"code": "5", "name": {"es": "red izquierda", "en": "net left"}},
+        {"code": "6", "name": {"es": "red derecha", "en": "net right"}}
+      ]
+    },
+    {
+      "id": "tabletennis-es",
+      "name": {"es": "Tenis de Mesa", "en": "Table Tennis", "ca": "Tennis de Taula"},
+      "locale": "es-ES",
+      "actions": [
+        {"name": {"es": "saque", "en": "serve"}, "isScoring": false},
+        {"name": {"es": "derecha", "en": "forehand"}, "isScoring": false},
+        {"name": {"es": "reves", "en": "backhand"}, "isScoring": false},
+        {"name": {"es": "smash", "en": "smash"}, "isScoring": true},
+        {"name": {"es": "bloqueo", "en": "block"}, "isScoring": false},
+        {"name": {"es": "cortada", "en": "chop"}, "isScoring": false},
+        {"name": {"es": "topspin", "en": "topspin"}, "isScoring": true}
+      ],
+      "efectividad": [
+        {"name": {"es": "punto", "en": "point"}, "positive": true},
+        {"name": {"es": "winner", "en": "winner"}, "positive": true},
+        {"name": {"es": "bien", "en": "good"}, "positive": true},
+        {"name": {"es": "excelente", "en": "excellent"}, "positive": true},
+        {"name": {"es": "fallo", "en": "miss"}, "positive": false},
+        {"name": {"es": "fuera", "en": "out"}, "positive": false},
+        {"name": {"es": "red", "en": "net"}, "positive": false},
+        {"name": {"es": "mal", "en": "bad"}, "positive": false}
+      ],
+      "zones": [
+        {"code": "1", "name": {"es": "izquierda", "en": "left"}},
+        {"code": "2", "name": {"es": "centro", "en": "center"}},
+        {"code": "3", "name": {"es": "derecha", "en": "right"}}
       ]
     }
   ]
